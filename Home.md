@@ -1,7 +1,7 @@
 Welcome to the DataExportCustomNode wiki!
 
 # Getting Started
-To get started using this custom node follow the installation guide below, then visit our documentation to learn more about the different features and options you have when configuring an export. 
+To get started using this custom node follow the installation guide below, then visit our [documentation](https://github.com/chrisstoll1/DataExportCustomNode/wiki/Documentation) to learn more about the different features and options you have when configuring an export. 
 ## Installation
 
  1. Download the latest release of the data export custom node [here](https://github.com/chrisstoll1/DataExportCustomNode/releases)
