@@ -1,4 +1,3 @@
-# Getting Started
 To get started using this custom node follow the installation guide below, then visit our documentation to learn more about the different features and options you have when configuring an export. 
 ## Installation
 
