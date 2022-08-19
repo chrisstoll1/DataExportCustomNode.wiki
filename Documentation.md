@@ -1,4 +1,3 @@
-# Documentation
 This page will provide all the information you'll need to build an export using this custom node
 
 # Export Types
