@@ -1,3 +1,4 @@
+
 This page will provide all the information you'll need to build an export using this custom node
 
 # Export Types
@@ -10,7 +11,7 @@ This export type will push data from your workflow to a local directory or file 
 > is running under*
 
 ### Export Path:
-You can specify the export destination in the Export Path field inside of the node. For the CSV export type, the path should include a filename with the .csv extension included. 
+The export path field is used to specify the desired destination of the CSV export. For the CSV export type, the path should include a filename with the .csv extension included. 
 
 Example: `C:\MyExports\Export.csv`
 
@@ -43,10 +44,10 @@ The connection string field can be used to specify the specific SQL Server insta
 Example: `Data Source=MyServer\SQLEXPRESS;Initial Catalog=MyDatabase;User ID=MyUser;Password=MyPassword;`
 
 ### Table Name:
-The table name field can be used to specify the name of the table data should be exported to. If the name matches an existing table, the node will attempt to export data into the existing columns in said table. 
+The table name field can be used to specify the name of the table that data will be exported to. If the name matches an existing table, the node will attempt to export data into the existing columns. 
 
-> **Note - If the name or type of the column in the target table changes, the node will create a new column with the specified column
-> name*
+> **Note - If the name or type of an existing column do not match what is being exported, the node will append a new column to the existing
+> table
 
 ## Field Mapping
 
