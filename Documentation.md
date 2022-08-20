@@ -26,7 +26,7 @@ If enabled, the node will insert a row at the top of the CSV with the column nam
 ### Append To Existing:
 If enabled, the node will append new records to an existing CSV file. 
 
-If disabled, the node will create a new file with the same name and the version appended.
+If disabled, the node will create a new file with the same name and appended version.
 
 Example: `Export_1.csv`
 
@@ -50,7 +50,7 @@ The table name field can be used to specify the name of the table that data will
 > table
 
 ## Field Mapping
-The field mapping can be used to configure which fields should be exported, the order the fields should appear in, and the column names for each of the exported fields. Each mapped field includes additional options that can be configured to modify the output of the data. Export rows can be re-ordered by dragging the row with the icon on the left. The rows are numbered from top to bottom and will map to the column number in the export from left to right. 
+The field mapping can be used to configure which fields should be exported, the order the fields should appear in, and the column names for each of the exported fields. Each mapped field includes additional [options](https://github.com/chrisstoll1/DataExportCustomNode/wiki/Documentation#field-options) that can be configured to modify the output of the data. Export rows can be re-ordered by dragging the row with the icon on the left. The rows are numbered from top to bottom and will map to the column number in the export from left to right. 
 
 ### Field
 The field drop-down can be used to specify either a process field or GlobalSearch field to export. The drop-down includes three system fields
@@ -76,5 +76,5 @@ The format field can be used to apply .net formatting to fields of three types.
  - [Float](https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-numeric-format-strings#standard-format-specifiers)
 
 ### Replacement
-Replacement can be used to run replacements on a given fields output. Replacements are ordered and run from top to bottom. The pattern match field can be populated with either a string or regex pattern. The node will use the replacement fields input to replace any matched text with the inputted value. Replacements can be re-ordered by dragging the row with the icon on the left. Replacements can be removed by clicking the delete button on the right. 
+Replacement can be used to run replacements on a given fields output. Replacements are ordered and run from top to bottom. The pattern match field can be populated with either a string or [regex pattern](https://docs.microsoft.com/en-us/dotnet/standard/base-types/regular-expression-language-quick-reference). The node will use the replacement fields input to replace any matched text with the inputted value. Replacements can be re-ordered by dragging the row with the icon on the left. Replacements can be removed by clicking the delete button on the right. 
 
