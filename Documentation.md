@@ -1,4 +1,5 @@
 
+
 This page will provide all the information you'll need to build an export using this custom node
 
 # Export Types
@@ -49,7 +50,7 @@ The table name field can be used to specify the name of the table that data will
 > **Note - If the name or type of an existing column do not match what is being exported, the node will append a new column to the existing
 > table
 
-## Field Mapping
+# Field Mapping
 The field mapping can be used to configure which fields should be exported, the order the fields should appear in, and the column names for each of the exported fields. Each mapped field includes additional [options](https://github.com/chrisstoll1/DataExportCustomNode/wiki/Documentation#field-options) that can be configured to modify the output of the data. Export rows can be re-ordered by dragging the row with the icon on the left. The rows are numbered from top to bottom and will map to the column number in the export from left to right. 
 
 ### Field
